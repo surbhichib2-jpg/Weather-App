@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Weather App
+
+</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div id="effects">
+
+<div id="cloudLayer1"></div>
+
+<div id="cloudLayer2"></div>
+
+<div id="particles"></div>
+
+</div>
+
+<div class="container">
+
+<h1>
+
+🌤 Weather App
+
+</h1>
+
+
+<!-- DARK MODE BUTTON -->
+
+<button id="themeBtn">
+
+🌙 Dark Mode
+
+</button>
+
+
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+<input
+
+type="text"
+
+id="city"
+
+placeholder="Enter city name"
+
+>
+
+<button
+
+onclick="getWeather()"
+
+>
+
+Search
+
+</button>
+
+</div>
+
+
+
+<!-- SEARCH HISTORY -->
+
+<div
+
+id="history"
+
+class="history"
+
+>
+
+</div>
+
+
+
+<!-- LOCATION BUTTON -->
+
+<button
+
+class="location-btn"
+
+onclick="getLocation()"
+
+>
+
+📍 Use My Location
+
+</button>
+
+
+
+<!-- WEATHER -->
+
+<div class="dashboard">
+
+<div
+id="weather"
+class="weather-card">
+
+</div>
+
+<div id="aqiCard"
+class="aqi-card">
+
+</div>
+
+
+<div
+id="hourlyForecast"
+class="hourly-container">
+
+</div>
+
+</div>
+
+<!-- FORECAST -->
+<div
+
+
+id="forecast"
+
+class="forecast-container"
+
+>
+
+</div>
+
+
+
+<!-- LOADER -->
+
+<div
+
+id="loader"
+
+class="loader"
+
+>
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
